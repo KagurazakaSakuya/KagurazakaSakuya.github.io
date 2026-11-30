@@ -1,0 +1,37 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 3961852 */
+  /* Color fonts */
+  src: 
+       url('./font_3961852.woff2') format('woff2'),
+       url('./font_3961852.woff') format('woff'),
+       url('./font_3961852.ttf') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-steam:before {
+  content: "\e686";
+}
+
+.icon-google:before {
+  content: "\e87a";
+}
+
+.icon-QQ:before {
+  content: "\e882";
+}
+
+.icon-bilibili-fill:before {
+  content: "\e69c";
+}
+
+.icon-discord:before {
+  content: "\ebf8";
+}
+
